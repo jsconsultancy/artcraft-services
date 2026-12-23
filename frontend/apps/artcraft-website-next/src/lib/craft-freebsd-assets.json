@@ -3,11 +3,11 @@
     "anicraft-0.3.0-freebsd-aarch64.tar.gz",
     "anicraft-0.3.0-freebsd-x86_64.tar.gz"
   ],
-  "artcraft-launcher@v0.21.0": [
-    "artcraft-launcher-0.21.0-freebsd-aarch64.pkg",
-    "artcraft-launcher-0.21.0-freebsd-aarch64.tar.gz",
-    "artcraft-launcher-0.21.0-freebsd-x86_64.pkg",
-    "artcraft-launcher-0.21.0-freebsd-x86_64.tar.gz"
+  "artcraft-launcher@v0.21.1": [
+    "artcraft-launcher-0.21.1-freebsd-aarch64.pkg",
+    "artcraft-launcher-0.21.1-freebsd-aarch64.tar.gz",
+    "artcraft-launcher-0.21.1-freebsd-x86_64.pkg",
+    "artcraft-launcher-0.21.1-freebsd-x86_64.tar.gz"
   ],
   "cadcraft@v0.22.1": [
     "cadcraft-0.22.1-freebsd-aarch64.pkg",
@@ -79,11 +79,11 @@
     "texturecraft-0.7.4-freebsd-x86_64.pkg",
     "texturecraft-0.7.4-freebsd-x86_64.tar.gz"
   ],
-  "vectorcraft@v0.26.0": [
-    "vectorcraft-0.26.0-freebsd-aarch64.pkg",
-    "vectorcraft-0.26.0-freebsd-aarch64.tar.gz",
-    "vectorcraft-0.26.0-freebsd-x86_64.pkg",
-    "vectorcraft-0.26.0-freebsd-x86_64.tar.gz"
+  "vectorcraft@v0.27.0": [
+    "vectorcraft-0.27.0-freebsd-aarch64.pkg",
+    "vectorcraft-0.27.0-freebsd-aarch64.tar.gz",
+    "vectorcraft-0.27.0-freebsd-x86_64.pkg",
+    "vectorcraft-0.27.0-freebsd-x86_64.tar.gz"
   ],
   "wordcraft@v0.21.0": [
     "wordcraft-0.21.0-freebsd-aarch64.pkg",
